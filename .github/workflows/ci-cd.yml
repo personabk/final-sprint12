@@ -28,7 +28,7 @@ jobs:
 
   publish:
     needs: test
-    if: contains(github.ref, 'refs/tags/v')
+    if:  true # Временно: запускать всегда, если test прошёл
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
